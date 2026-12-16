@@ -1,0 +1,6 @@
+{
+  "name": "VillageVet India",
+  "description": "India's connected agri-tech and animal healthcare ecosystem—bridging farmers, veterinary services, quality livestock products, and smart digital solutions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

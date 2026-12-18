@@ -6,8 +6,7 @@ interface HeroAnimationProps {
   onNavigate: (route: AppRoute) => void;
 }
 
-const HERO_VIDEO_PATH =
-  '/assets/aistudio/gemini_generated_video_ce95e878_clean_5d5caea5.mp4';
+const HERO_VIDEO_PATH = '/assets/aistudio/video_v1_clean.mp4';
 
 const containerVariants = {
   hidden: { opacity: 0 },
